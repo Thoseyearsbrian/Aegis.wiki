@@ -1,4 +1,4 @@
-## 🔐 Disclaimer
+## Disclaimer
 
 This project is a non-profit, open-source security rule set aimed at helping users enhance their network defense capabilities. By using this project, you acknowledge that you have read, understood, and agreed to the following terms:
 

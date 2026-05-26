@@ -1,4 +1,4 @@
-## ⚠️ Important Notes
+## Important Notes
 
 1. **Rule Mode is mandatory — otherwise, Aegis’s rule-based identification, routing, and protection capabilities may not function properly**
 
