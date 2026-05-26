@@ -1,59 +1,57 @@
-## >Routing Policy
-
-### > AI Assistant
+## > AI Assistant
 
 RULE-SET,https://raw.githubusercontent.com/Thoseyearsbrian/Aegis/main/rules/OpenAI.list
 
-### > Apple Services
+## > Apple Services
 
 RULE-SET,https://raw.githubusercontent.com/Thoseyearsbrian/Aegis/main/rules/Apple.list
 
-### > GitHub
+## > GitHub
 
 RULE-SET,https://raw.githubusercontent.com/Thoseyearsbrian/Aegis/main/rules/GitHub.list
 
-### > Crypto
+## > Crypto
 
 RULE-SET,https://raw.githubusercontent.com/Thoseyearsbrian/Aegis/main/rules/Crypto.list,
 
-### > Microsoft
+## > Microsoft
 
 RULE-SET,https://raw.githubusercontent.com/Thoseyearsbrian/Aegis/main/rules/Microsoft.list
 
-### > Google Services
+## > Google Services
 
 RULE-SET,https://raw.githubusercontent.com/Thoseyearsbrian/Aegis/main/rules/Google.list
 
-### > Social Platforms
+## > Social Platforms
 
 RULE-SET,https://raw.githubusercontent.com/Thoseyearsbrian/Aegis/main/rules/Telegram.list
 
-### > Gaming Platforms
+## > Gaming Platforms
 
 RULE-SET,https://raw.githubusercontent.com/Thoseyearsbrian/Aegis/main/rules/GamePlatforms.list
 
-### > WeChat
+## > WeChat
 
 RULE-SET,https://raw.githubusercontent.com/Thoseyearsbrian/Aegis/main/rules/WeChat.list
 
-### > Streaming Media
+## > Streaming Media
 
 RULE-SET,https://raw.githubusercontent.com/Thoseyearsbrian/Aegis/main/rules/ChinaMedia.list
 
 RULE-SET,https://raw.githubusercontent.com/Thoseyearsbrian/Aegis/main/rules/GlobalMedia.list
 
-### > Regional Routing
+## > Regional Routing
 
 RULE-SET,https://raw.githubusercontent.com/Thoseyearsbrian/Aegis/main/rules/RegionalRouting.list
 
-### > Proxy
+## > Proxy
 
 RULE-SET,https://raw.githubusercontent.com/Thoseyearsbrian/Aegis/main/rules/Proxy.list
 
-### > China
+## > China
 
 RULE-SET,https://raw.githubusercontent.com/Thoseyearsbrian/Aegis/main/rules/China.list
 
-### > Local Area Network Addresses
+## > Local Area Network Addresses
 
 RULE-SET,LAN

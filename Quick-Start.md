@@ -1,10 +1,8 @@
-## Quick Start
-
-### Simple Flow
+## Simple Flow
 
 Copy the configuration link -> Open Surge -> Download configuration from URL -> Paste the link -> Edit in text mode -> Replace “your node” with the corresponding parameters -> Enable rules -> Refresh resources -> Verify basic connectivity -> Done!
 
-### Detailed Steps
+## Detailed Steps
 
 1. Copy the Aegis configuration link.
 2. Open Surge and choose to download the configuration from URL.

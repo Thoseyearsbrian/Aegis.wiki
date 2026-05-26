@@ -1,5 +1,3 @@
-## License
-
 This project is licensed under the [Apache License 2.0](https://github.com/Thoseyearsbrian/Aegis/blob/main/LICENSE).
 
 You may freely use, modify, and distribute this project, including for commercial purposes, provided that you comply with the terms of the license.

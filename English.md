@@ -1,5 +1,3 @@
-# English
-
 The English documentation entry for the Aegis Wiki.
 
 This documentation is used to organize Aegis usage instructions, configuration logic, rule modules, and frequently asked questions. The Wiki does not replace the repository README, but serves as supplementary documentation that is easier to read and extend.

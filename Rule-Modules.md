@@ -1,5 +1,3 @@
-## Rule Modules
-
 | Module ID | Module Name | File Name | Description | Criteria |
 | :-------: | :---------: | :------------------------: | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | ① | Untrusted Certificate Authorities | CA_Block.list | Flags CA root certificates, OCSP endpoints, and CRL domains with known incidents of misuse or revocation. Recommended for scenarios requiring enhanced digital trust. (Advanced Module – Disabled by Default) | Involves cases of certificate misuse, unauthorized issuance, or public revocation records |
