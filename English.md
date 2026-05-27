@@ -4,13 +4,11 @@ This documentation is used to organize Aegis usage instructions, configuration l
 
 ## Project Overview
 
-A personal digital firewall ruleset for Surge, helping users achieve precise local traffic identification and classification on iOS and macOS, and define traffic policies according to their own needs.
+Aegis is a personal digital firewall ruleset for Surge, helping users achieve precise local traffic identification and classification on iOS and macOS, and define traffic policies according to their own needs.
 
-In Aegis, rules are not responsible for directly intervening in communication behavior. They are used to identify, classify, and structurally present communication behavior.
+Aegis uses rule modules to identify, classify, and structurally present local network communication, helping users understand the source, type, and behavioral characteristics of different traffic.
 
-A rule match only indicates that the communication has been identified. It describes the type and behavioral characteristics of the traffic, but does not itself make a risk judgment.
-
-Whether a policy should be enabled, how traffic should be routed, and whether further restrictions are needed are always decisions controlled by the user.
+Users can apply these identification results to policy routing, access control, risk observation, or other local network management scenarios according to their own needs.
 
 ## Quick Links
 
@@ -25,14 +23,6 @@ Whether a policy should be enabled, how traffic should be routed, and whether fu
 
 ## Final Note
 
-Aegis is not a “solution”, but an attempt. It tries to answer not “whether something should be blocked”, but “whether you know what is happening”.
+Aegis does not replace users in making network policy decisions. Instead, it helps users understand the type, source, and behavioral characteristics of local traffic through a clear and auditable ruleset structure.
 
-In an environment where security issues are becoming increasingly complex and automated decision-making is becoming more common, Aegis has always believed that:
-
-Everyone should have the right to understand and control their own network traffic.
-
-Understanding is the premise for users to regain a sense of security.
-
-Aegis is merely one attempt in this exploration.
-
-The final choice always belongs to the user.
+The core goal of Aegis is to provide users with a more transparent basis for traffic observation and a more controllable space for local policy decisions in complex network environments.
