@@ -1,16 +1,21 @@
 ## Simple Flow
 
-Copy the configuration link -> Open Surge -> Download configuration from URL -> Paste the link -> Edit in text mode -> Replace “your node” with the corresponding parameters -> Enable rules -> Refresh resources -> Verify basic connectivity -> Done!
+macOS: Copy the configuration link -> Open Surge -> Download configuration from URL -> Paste the link -> Edit in text mode -> Replace “your node” with the corresponding parameters -> Add the proxy provider domain rule -> Enable rules -> Refresh resources -> Verify basic connectivity -> Done!
 
 ## Detailed Steps
+
+macOS:
 
 1. Copy the Aegis configuration link.
 2. Open Surge and choose to download the configuration from URL.
 3. Paste the configuration link and complete the import.
 4. Enter text mode and replace “your node” with your actual node parameters.
-5. Enable the corresponding rule modules as needed.
-6. Manually refresh external resources.
-7. Visit a site that can be used to verify connectivity and confirm that basic network access works normally.
+5. Add the proxy provider domain rule to ensure that the node service domain is accessed through the Proxy policy group.
+
+   Path: Rules -> New Standard Rule -> DOMAIN-SUFFIX -> example.com (proxy provider domain) -> Proxy -> Done.
+6. Enable the corresponding rule modules as needed.
+7. Manually refresh external resources.
+8. Visit a site that can be used to verify connectivity and confirm that basic network access works normally.
 
 ## Configuration Guide
 
