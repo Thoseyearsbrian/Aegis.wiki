@@ -1,15 +1,33 @@
 ## Simple Flow
 
-macOS: 
+### iOS
 
-Copy the configuration link -> Open Surge -> Download configuration from URL -> Paste the link -> Edit in text mode -> Replace “your node” with the corresponding parameters -> Add the proxy provider domain rule -> Enable rules -> Refresh resources -> Verify basic connectivity -> Done!
+Copy the configuration link -> Open Surge -> Download Profile from URL -> Paste the link -> Edit in TextMode -> Replace “your node” with the corresponding parameters -> Add the proxy provider domain rule -> Enable rules -> Refresh resources -> Verify basic connectivity -> Done!
+
+### macOS
+
+Copy the configuration link -> Open Surge -> Install configuration from URL -> Paste the link -> Edit in TextMode -> Replace “your node” with the corresponding parameters -> Add the proxy provider domain rule -> Enable rules -> Refresh resources -> Verify basic connectivity -> Done!
 
 ## Detailed Steps
 
-macOS:
+### iOS
 
 1. Copy the Aegis configuration link.
-2. Open Surge and choose to download the configuration from URL.
+2. Open Surge and choose to Download Profile from URL.
+3. Paste the configuration link and complete the import.
+4. Edit in text mode and replace “your node” with your actual node parameters.
+5. Add the proxy provider domain rule to ensure that the node service domain is accessed through the Proxy policy group.
+
+   Path: [Rule] -> Add DOMAIN-SUFFIX,example.com,Proxy (proxy provider domain) -> Done.
+6. Enable the corresponding rule modules as needed by removing the “# ” before each rule module.
+7. To enable optional regional routing, remove the “# ” before the corresponding country routing rule.
+8. Manually refresh external resources.
+9. Visit a site that can be used to verify connectivity and confirm that basic network access works normally.
+
+### macOS
+
+1. Copy the Aegis configuration link.
+2. Open Surge and choose to install the configuration from URL.
 3. Paste the configuration link and complete the import.
 4. Enter text mode and replace “your node” with your actual node parameters.
 5. Add the proxy provider domain rule to ensure that the node service domain is accessed through the Proxy policy group.
