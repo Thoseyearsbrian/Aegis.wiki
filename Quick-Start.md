@@ -6,7 +6,7 @@ Copy the configuration link -> Open Surge -> Download Profile from URL -> Paste 
 
 ### macOS
 
-Copy the configuration link -> Open Surge -> Install configuration from URL -> Paste the link -> Edit in TextMode -> Replace “your node” with the corresponding parameters -> Add the proxy provider domain rule -> Enable rules -> Refresh resources -> Verify basic connectivity -> Done!
+Copy the configuration link -> Open Surge -> Install Profile from URL -> Paste the link -> Edit in TextMode -> Replace “your node” with the corresponding parameters -> Add the proxy provider domain rule -> Enable rules -> Refresh resources -> Verify basic connectivity -> Done!
 
 ## Detailed Steps
 
@@ -21,20 +21,20 @@ Copy the configuration link -> Open Surge -> Install configuration from URL -> P
    Path: [Rule] -> Add DOMAIN-SUFFIX,example.com,Proxy (proxy provider domain) -> Done.
 6. Enable the corresponding rule modules as needed by removing the “# ” before each rule module.
 7. To enable optional regional routing, remove the “# ” before the corresponding country routing rule.
-8. Manually refresh external resources.
+8. Manually refresh External Resources.
 9. Visit a site that can be used to verify connectivity and confirm that basic network access works normally.
 
 ### macOS
 
 1. Copy the Aegis configuration link.
-2. Open Surge and choose to install the configuration from URL.
+2. Open Surge and choose to Install Profile from URL.
 3. Paste the configuration link and complete the import.
 4. Enter text mode and replace “your node” with your actual node parameters.
 5. Add the proxy provider domain rule to ensure that the node service domain is accessed through the Proxy policy group.
 
    Path: Rules -> New Standard Rule -> DOMAIN-SUFFIX -> example.com (proxy provider domain) -> Proxy -> Done.
 6. Enable the corresponding rule modules as needed.
-7. Manually refresh external resources.
+7. Manually refresh External Resources.
 8. Visit a site that can be used to verify connectivity and confirm that basic network access works normally.
 
 ## Configuration Guide
