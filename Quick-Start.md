@@ -1,6 +1,8 @@
 ## Simple Flow
 
-macOS: Copy the configuration link -> Open Surge -> Download configuration from URL -> Paste the link -> Edit in text mode -> Replace “your node” with the corresponding parameters -> Add the proxy provider domain rule -> Enable rules -> Refresh resources -> Verify basic connectivity -> Done!
+macOS: 
+
+Copy the configuration link -> Open Surge -> Download configuration from URL -> Paste the link -> Edit in text mode -> Replace “your node” with the corresponding parameters -> Add the proxy provider domain rule -> Enable rules -> Refresh resources -> Verify basic connectivity -> Done!
 
 ## Detailed Steps
 
