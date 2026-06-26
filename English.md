@@ -16,14 +16,13 @@ Users can apply these identification results to policy routing, access control, 
 - [Rule Modules](Rule-Modules)
 - [Routing Policy](Routing-Policy)
 - [Versioning](Versioning)
+- [Video Tutorials](Video-Tutorials)
 - [Important Notes](Important-Notes)
 - [Special Thanks](Special-Thanks)
 - [Disclaimer](Disclaimer)
 - [Community Support](Community-Support)
 - [License](License)
 - [FAQ](FAQ)
-- [YouTube iOS Tutorial](YouTube-iOS-Tutorial)
-- [YouTube macOS Tutorial](YouTube-macOS-Tutorial)
 
 ## Final Note
 
