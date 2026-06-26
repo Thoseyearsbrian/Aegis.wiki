@@ -100,22 +100,5 @@ iOS: Open Surge -> Aegis Configuration -> Edit in Text Mode -> Optional Regional
 
 Please select the platform you are using and visit the corresponding video tutorial page:
 
-Beginner-Friendly Surge Guide · iOS (4K) ｜ Click the cover image to watch on YouTube
-
-<p align="center">
-<a href="https://youtu.be/cKhRdQF5FTo">
-  <img src="https://raw.githubusercontent.com/Thoseyearsbrian/Aegis/main/assets/covers/beginner-friendly-surge-guide-ios-4k.png"
-       alt="Beginner-Friendly Surge Guide · iOS (4K)"
-       width="600" />
-</a>
-</p>
-
-Beginner-Friendly Surge Guide · macOS (4K) ｜ Click the cover image to watch on YouTube
-
-<p align="center">
-<a href="https://youtu.be/ano6ysBlD5s">
-  <img src="https://raw.githubusercontent.com/Thoseyearsbrian/Aegis/main/assets/covers/beginner-friendly-surge-guide-macos-4k.png"
-       alt="Beginner-Friendly Surge Guide · macOS (4K)"
-       width="600" />
-</a>
-</p>
+  - [YouTube iOS Tutorial](YouTube-iOS-Tutorial)
+  - [YouTube macOS Tutorial](YouTube-macOS-Tutorial)
