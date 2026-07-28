@@ -20,7 +20,6 @@ Users can apply these identification results to policy routing, access control, 
 - [Important Notes](Important-Notes)
 - [Special Thanks](Special-Thanks)
 - [Disclaimer](Disclaimer)
-- [Community Support](Community-Support)
 - [License](License)
 - [FAQ](FAQ)
 
