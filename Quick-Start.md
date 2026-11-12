@@ -76,8 +76,6 @@ GEOIP,DE,Proxy # Route Germany region traffic through proxy
 
 GEOIP,RU,Proxy # Route Russia region traffic through proxy
 
-GEOIP,EU,Proxy # Route EU region traffic through proxy
-
 GEOIP,AU,Proxy # Route Australia region traffic through proxy
 
 GEOIP,JP,Proxy # Route Japan region traffic through proxy
