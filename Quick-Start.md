@@ -1,5 +1,3 @@
-## Simple Flow
-
 ### Configuration Guide
 
 <p align="center">
