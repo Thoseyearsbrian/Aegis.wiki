@@ -1,11 +1,14 @@
-## Why does the configuration not take effect after import?
 
-Please confirm that the current configuration is enabled, the node information has been filled in correctly, the policy group used by the node points to an available proxy policy, the related rule policy groups point to available policies, and external resources have been manually refreshed.
+<details>
+<summary>1. Unable to update resources after importing the Aegis configuration. How can I resolve this?</summary>
 
-## Do I need to re-import the configuration after a RULE-SET update?
+Please verify that the current configuration is enabled, the node information is entered correctly, the node domains have been added to the proxy rules, the relevant rule policy groups are set to the appropriate policies, and all external resources have been successfully updated.
 
-Usually no. After the rule files are updated, manually refreshing external resources is sufficient. Only when the configuration file itself has been changed do you need to re-import or reload the configuration.
+</details>
 
-## Why does the policy not change after modifying the configuration?
+<details>
+<summary>2. Do I need to re-import the configuration after a new version of Aegis is released?</summary>
 
-Please confirm that the configuration has been saved, and reload the current configuration when necessary. If the modification involves external rule resources, please refresh the external resources as well.
+Please refer to the latest Releases notes to determine whether the configuration needs to be re-imported, and follow the corresponding instructions to complete the update.
+
+</details>
